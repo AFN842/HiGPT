@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HI GPT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header class="header">
+            <div class="logo">HI GPT</div>
+            <div class="status">
+                <span class="status-dot"></span>
+                Online
+            </div>
+        </header>
+
+        <main class="chat">
+            <div class="bot-message" id="bot-message">
+                HI! How can I help you?
+            </div>
+        </main>
+
+        <form class="input-area" onsubmit="event.preventDefault(); sendMessage();">
+            <input
+                type="text"
+                id="user-message"
+                placeholder="Write something..."
+                autocomplete="off"
+            >
+            <button type="submit">Send</button>
+        </form>
+
+        <footer>HI GPT · Version 0.1</footer>
+
+    </div>
+
+    <script src="js/brain.js"></script>
+
+</body>
+</html>
