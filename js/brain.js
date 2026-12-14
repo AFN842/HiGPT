@@ -37,6 +37,16 @@ function sendMessage() {
         answer = answers[Math.floor(Math.random() * answers.length)];
     }
 
+    else if (user.includes("bye")) {
+        let answers = [
+            "Good bye! see you soon",
+            "Bye! Bye!",
+            "Good bye!"
+        ]
+
+        answer = answers[Math.floor(Math.random() * answers.length)];
+    }
+
     else if (user.includes("how")) {
         let answers = [
             "I'm doing great! How about you?",
@@ -59,6 +69,25 @@ function sendMessage() {
             "My name is Hi GPT I can search and I can answer you",
             "I`m Hi GPT",
             "Hi GPTTTTTTTTTTTTTTTTTTTT!!!!!!!!!!"
+        ]
+
+        answer = answers[Math.floor(Math.random() * answers.length)];
+    }
+
+    else if (user.includes("python")) {
+        let answers = [
+            "Python is a simple programming language",
+            "Python is a programming language",
+            "Python? it is a programming language"
+        ]
+
+        answer = answers[Math.floor(Math.random() * answers.length)];
+    }
+
+    else if (user.includes("javascript")) {
+        let answers = [
+            "Oh Javascript! I created with this language",
+            "It`s a programming language for developing websites"
         ]
 
         answer = answers[Math.floor(Math.random() * answers.length)];
