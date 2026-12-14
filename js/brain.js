@@ -66,9 +66,9 @@ function sendMessage() {
 
     else if (user.includes("your name")) {
         let answers = [
-            "My name is Hi GPT I can search and I can answer you",
-            "I`m Hi GPT",
-            "Hi GPTTTTTTTTTTTTTTTTTTTT!!!!!!!!!!"
+            "My name is Hi GPT 0.1.1 I can answer you",
+            "I`m Hi GPT 0.1.1",
+            "Hi GPTTTTTTTTTTTTTTTTTTTT!!!!!!!!!! 0.1.1"
         ]
 
         answer = answers[Math.floor(Math.random() * answers.length)];
