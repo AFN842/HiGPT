@@ -40,7 +40,7 @@ HI-GPT/
 
 ## Version
 
-**Current Version:** 0.1.1
+**Current Version:** 0.2
 
 **Status:** In Development
 

@@ -9,7 +9,7 @@
 </head>
 <body>
 
-    <div class="app">
+    <div class="app" id="app">
 
         <header class="header">
             <div class="logo">HI GPT</div>
@@ -35,10 +35,15 @@
             <button type="submit">Send</button>
         </form>
 
-        <footer>HI GPT · Version 0.1.1</footer> 
+        <footer>HI GPT · Version 0.2</footer> 
 
     </div>
 
+    <div class="error" id="error">
+        <h1>:(</h1>
+        <p>Don`t speak about <span>Iran</span> okay?</p>
+        <button onclick="backToHome()">Get back?</button>
+    </div>
     <script src="js/brain.js"></script>
 
 </body>

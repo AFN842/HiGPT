@@ -9,6 +9,11 @@ function sendMessage() {
     if (user === "") {
         answer = "HI! How can I help you?"
     }
+    else if (user.includes("iran")) {
+        document.getElementById("app").style.display = "none";
+        document.getElementById("error").style.display = "block"
+        answer = "Okay but don`t speak about Iran!"
+    }
     else if (user.includes("hi")) {
         let answers = [
             "Hello how are you?",
@@ -66,9 +71,9 @@ function sendMessage() {
 
     else if (user.includes("your name")) {
         let answers = [
-            "My name is Hi GPT 0.1.1 I can answer you",
-            "I`m Hi GPT 0.1.1",
-            "Hi GPTTTTTTTTTTTTTTTTTTTT!!!!!!!!!! 0.1.1"
+            "My name is Hi GPT 0.2 I can answer you",
+            "I`m Hi GPT 0.2",
+            "Hi GPTTTTTTTTTTTTTTTTTTTT!!!!!!!!!! 0.2"
         ]
 
         answer = answers[Math.floor(Math.random() * answers.length)];
@@ -93,6 +98,38 @@ function sendMessage() {
         answer = answers[Math.floor(Math.random() * answers.length)];
     }
 
+    else if (user.includes("html")) {
+        let answers = [
+            "HTMl is a type of web developing languages like JS, CSS, React",
+            "HTML is a type of web developing languages like JS, CSS, React"
+        ]
+
+        answer = answers[Math.floor(Math.random() * answers.length)];
+
+    }
+
+    else if (user.includes("github")) {
+        let answers = [
+            "Oh! Github. Github is a site with peoples and this site is famous in the programmers CV",
+            "Github link is github.com and Github is a site with and this site is famous in the programmers CV"
+        ]
+
+        answer = answers[Math.floor(Math.random() * answers.length)];
+    }
+
+    else if (user.includes("teach")) {
+        answer = "sorry but i can`t teach you anything :("
+    } 
+
+    else if (user.includes("okay")) {
+        let answers = [
+            "Oh. Thanks",
+            "Hmm... Anything else?"
+        ]
+
+        answer = answers[Math.floor(Math.random() * answers.length)]
+    }
+
     else {
         let answers = [
             "Sorry, But I don`t Understand you can say to my programmer to add this question",
@@ -104,3 +141,7 @@ function sendMessage() {
     showBotMessage(answer);
     document.getElementById("user-message").value = "";
 };
+function backToHome() {
+    document.getElementById("error").style.display = "none"
+    document.getElementById("app").style.display = "flex"
+}
