@@ -13,6 +13,7 @@
 
         <header class="header">
             <div class="logo">HI GPT</div>
+
             <div class="status">
                 <span class="status-dot"></span>
                 Online
@@ -25,17 +26,44 @@
             </div>
         </main>
 
-        <form class="input-area" onsubmit="event.preventDefault(); sendMessage();">
+        <form class="input-area"
+            onsubmit="event.preventDefault(); sendMessage();">
+
             <input
                 type="text"
                 id="user-message"
                 placeholder="Write something..."
                 autocomplete="off"
             >
-            <button type="submit">Send</button>
+
+            <div class="input-controls">
+
+                <div class="model-box">
+                    <span class="model-icon">✦</span>
+
+                    <select
+                        id="model-selector"
+                        aria-label="Select model"
+                        onchange="currentModel = this.value"
+                    >
+                        <option value="Hi neon">Hi neon</option>
+                        <option value="Hi answer">Hi answer</option>
+                    </select>
+
+                    <span class="model-arrow">⌄</span>
+                </div>
+
+                <button type="submit" aria-label="Send message">
+                    ↑
+                </button>
+
+            </div>
         </form>
 
-        <footer>HI GPT · Version 0.2</footer> 
+        <footer>
+            HI GPT · Version 0.3 | Contact me on Email
+            <a href="mailto:amiralifateminavokh@gmail.com">AmiraliFatemi</a>
+        </footer>
 
     </div>
 
@@ -44,6 +72,7 @@
         <p>Don`t speak about <span>Iran</span> okay?</p>
         <button onclick="backToHome()">Get back?</button>
     </div>
+
     <script src="js/brain.js"></script>
 
 </body>

@@ -40,7 +40,7 @@ HI-GPT/
 
 ## Version
 
-**Current Version:** 0.2
+**Current Version:** 0.3
 
 **Status:** In Development
 
@@ -54,7 +54,7 @@ HI-GPT/
 ## Developer
 
 Created by AFN842.
-
+amiralifateminavokh@gmail.com
 ---
 
 *HI GPT — A small project with a big goal.*
