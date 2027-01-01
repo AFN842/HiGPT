@@ -6,6 +6,7 @@ function showBotMessage(message) {
 function sendMessage() {
     const user = document.getElementById("user-message").value.toLowerCase();
     if (currentModel === "Hi neon") {
+        document.getElementById("user-message").placeholder = "Write something..."
         let answer;
         if (user === "") {
             answer = "HI! How can I help you?"
@@ -131,6 +132,25 @@ function sendMessage() {
             answer = answers[Math.floor(Math.random() * answers.length)]
         }
 
+        else if (user.includes("math")) {
+            let answers = [
+                "I`m not a calculator but you can use AmirCalc in AFN842`s Github",
+                "I can`t do math :(",
+                "I don`t no what is Math :("
+            ]
+
+            answer = answers[Math.floor(Math.random() * answers.length)];
+        }
+
+        else if (user.includes("Search")) {
+            let answers = [
+                "Now. I can`t search but in V 3.0 I will search :)",
+                "Not now but in V 3.0 :)"
+            ]
+
+            answer = answers[Math.floor(Math.random() * answers.length)];
+        }
+
         else {
             let answers = [
                 "Sorry, But I don`t Understand you can say to my programmer to add this question or you can change model to Hi answer",
@@ -204,7 +224,12 @@ function sendMessage() {
             "GitHub is a code hosting platform.",
             "You're welcome!",
             "Okay!",
-            "I don't know that yet."
+            "I don't know that yet.",
+            "Now. I can`t search but in V 3.0 I will search :)",
+            "Not now but in V 3.0 :)",
+            "I`m not a calculator but you can use AmirCalc in AFN842`s Github",
+            "I can`t do math :(",
+            "I don`t no what is Math :("
         ];
 
         
