@@ -1,3 +1,25 @@
+username = localStorage.getItem("UsernameHi")
+
+if (username) {
+    document.getElementById("signup").style.display = "none"
+    document.getElementById("app").style.display = "flex"
+}
+else {
+    document.getElementById("app").style.display = "none"
+    document.getElementById("signup").style.display = "block"
+}
+
+
+function AddUser() {
+    localStorage.setItem("UsernameHi", document.getElementById("User-Name").value)
+    localStorage.setItem("UserAgeHi", document.getElementById("User-Age").value)
+
+    username = localStorage.getItem("UsernameHi")
+
+    document.getElementById("app").style.display = "flex"
+    document.getElementById("signup").style.display = "none"
+}
+
 let currentModel = "Hi neon"
 function showBotMessage(message) {
     document.getElementById("bot-message").innerText = message;
@@ -151,6 +173,15 @@ function sendMessage() {
             answer = answers[Math.floor(Math.random() * answers.length)];
         }
 
+        else if (user.includes("my name?")) {
+            let answers = [
+                "Your name is " + username,
+                username
+            ]
+
+            answer = answers[Math.floor(Math.random() * answers.length)];
+        }
+
         else {
             let answers = [
                 "Sorry, But I don`t Understand you can say to my programmer to add this question or you can change model to Hi answer",
@@ -246,4 +277,7 @@ function sendMessage() {
 function backToHome() {
     document.getElementById("error").style.display = "none"
     document.getElementById("app").style.display = "flex"
+}
+function HideApp() {
+    document.getElementById("app").style.display = "none"
 }
